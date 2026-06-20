@@ -14,6 +14,9 @@ out/
 # VS Code
 .vscode/
 
+# Claude Code
+/.claude
+
 # Test results
 [Tt]est[Rr]esult*/
 *.trx
